@@ -1,0 +1,9 @@
+.git
+.gitignore
+.netlify
+.taste-skill
+README.md
+LICENSE
+netlify.toml
+wrangler.jsonc
+.assetsignore
