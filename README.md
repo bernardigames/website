@@ -6,8 +6,8 @@ A simple static web page listing browser games made by Bernardi Games, so you an
 
 ## Current Games
 
-- **Stick Fighter** — https://stickfighter.bernardi.games
-- **Cave Explorer** — https://cave.bernardi.games
+- **Stick Fighter** — https://stickfighter.bernardi.games ([GitHub](https://github.com/bernardigames/stick-fighter))
+- **Cave Explorer** — https://cave.bernardi.games ([GitHub](https://github.com/bernardigames/cave-explorer))
 
 ## Project Structure
 
@@ -41,13 +41,17 @@ A simple static web page listing browser games made by Bernardi Games, so you an
        <div class="game-info">
          <h2><a href="https://mygame.bernardi.games" target="_blank" rel="noopener noreferrer">My Game</a></h2>
          <p class="game-desc">Short one- or two-sentence description of the game.</p>
-         <p class="game-url"><a href="https://mygame.bernardi.games" target="_blank" rel="noopener noreferrer">https://mygame.bernardi.games</a></p>
+         <div class="game-links">
+           <a class="game-url" href="https://mygame.bernardi.games" target="_blank" rel="noopener noreferrer">https://mygame.bernardi.games</a>
+           <!-- Include the GitHub link below only if the game has a public repository -->
+           <a class="game-repo" href="https://github.com/bernardigames/my-game" target="_blank" rel="noopener noreferrer">GitHub</a>
+         </div>
        </div>
      </article>
    </li>
    ```
 
-   *(If you only have one image file, you can omit the `srcset` and `sizes` attributes and just set `src`, `width`, and `height`.)*
+   *(If you only have one image file, you can omit the `srcset` and `sizes` attributes and just set `src`, `width`, and `height`. If the game's repository is private or does not have one, omit the `<a class="game-repo">` line.)*
 
 3. **Preview locally (optional)**
    Open `index.html` directly in your browser, or run a quick local server:
