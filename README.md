@@ -1,5 +1,7 @@
 # Bernardi Games Website
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/99199b81-cc21-4347-8095-e135fbf51811/deploy-status)](https://app.netlify.com/projects/bernardi-games/deploys)
+
 A simple static web page listing browser games made by Bernardi Games, so you and your family can find and launch them without remembering each URL.
 
 ## Current Games
