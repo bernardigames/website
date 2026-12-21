@@ -8,10 +8,6 @@
     {
       "pattern": "bernardi.games",
       "custom_domain": true
-    },
-    {
-      "pattern": "www.bernardi.games",
-      "custom_domain": true
     }
   ]
 }
