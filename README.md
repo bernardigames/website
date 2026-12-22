@@ -6,6 +6,7 @@ A simple static web page listing browser games made by Bernardi Games, so you an
 
 - **Stick Fighter** — https://stickfighter.bernardi.games ([GitHub](https://github.com/bernardigames/stick-fighter))
 - **Cave Explorer** — https://cave.bernardi.games ([GitHub](https://github.com/bernardigames/cave-explorer))
+- **Yolk Shift** — https://yolk-shift.bernardi.games ([GitHub](https://github.com/bernardigames/yolk-shift))
 
 ## Project Structure
 
